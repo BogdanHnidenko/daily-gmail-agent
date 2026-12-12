@@ -1,0 +1,9 @@
+{
+  "_note": "Sample report with made-up senders and data. Real reports are generated in Ukrainian.",
+  "sections": [
+    "📬 <b>12.12.2026 · Emails from the last 24 hours</b>\n\n<b>🚨 ACTION NEEDED / URGENT</b>  ·  2\n━━━━━━━━━━━━━━━━\n\n▸ <b>Example Cloud</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc123\">New sign-in from an unknown device</a>\n<i>Sign-in from Chrome on Windows you don't recognise — check active sessions and change the password if it wasn't you.</i>\n\n▸ <b>\"Support Team\" &lt;no-reply@examp1e-bank.co&gt;</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc124\">Your account will be suspended</a>\n<i>Looks like phishing: look-alike domain and a request to confirm card details. Don't open the link.</i>",
+    "<b>💼 WORK &amp; PROJECTS</b>  ·  2\n━━━━━━━━━━━━━━━━\n\n▸ <b>Jane Doe, Example Studio</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc125\">React / Next.js role — intro call?</a>\n<i>Recruiter offers a remote Middle React / Next.js role and asks for a 20-minute call this week.</i>\n\n▸ <b>App Store Connect</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc126\">Your submission was approved</a>\n<i>New app version passed review and is ready for release.</i>",
+    "<b>💳 FINANCE, BILLS &amp; BOOKINGS</b>  ·  2\n━━━━━━━━━━━━━━━━\n\n▸ <b>Example Hosting</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc127\">Receipt #1042</a>\n<i>Monthly plan paid: 12.00 USD.</i>\n\n▸ <b>Example Stays</b>\n<a href=\"https://mail.google.com/mail/u/0/#all/abc128\">Booking confirmed</a>\n<i>3 nights from 20.12, total 96.00 EUR, free cancellation until 18.12.</i>",
+    "<b>📌 OTHER IMPORTANT</b>\n━━━━━━━━━━━━━━━━\n\n<i>No new emails.</i>\n\n━━━━━━━━━━━━━━━━\n📋 <b>SUMMARY</b>\nFirst check the unknown sign-in and ignore the phishing email. 2 receipts: 12.00 USD, 96.00 EUR.\n\n🗑 <i>Skipped 14 promotional emails.</i>"
+  ]
+}
